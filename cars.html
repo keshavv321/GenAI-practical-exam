@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velocity Auto | Premium Collection</title>
+    <link rel="stylesheet" href="cars.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="brand">VELOCITY</a>
+            <ul class="nav-links">
+                <li><a href="#models">Models</a></li>
+                <li><a href="#engineering">Engineering</a></li>
+                <li><a href="#technology">Technology</a></li>
+                <li><a href="index.html" style="color: var(--accent);">Astra Space</a></li>
+                <li><a href="#contact" class="btn-outline">Test Drive</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="fade-up">Unleash <br><span class="accent">Performance.</span></h1>
+            <p class="fade-up delay-1">Experience the pinnacle of automotive engineering. Uncompromising speed, unparalleled luxury.</p>
+            <div class="btn-group fade-up delay-2">
+                <a href="#models" class="btn btn-primary">Discover the Fleet</a>
+            </div>
+        </div>
+        <div class="hero-image-container">
+            <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&w=1600&q=80" alt="Velocity Sports Car" class="hero-car">
+        </div>
+    </header>
+
+    <!-- Legacy Section -->
+    <section id="legacy" class="legacy-section">
+        <div class="container legacy-container">
+            <div class="legacy-image fade-up">
+                <img src="https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&fit=crop&w=800&q=80" alt="Velocity Legacy">
+                <div class="year-badge">EST. 1985</div>
+            </div>
+            <div class="legacy-text fade-up delay-1">
+                <h2>Born on the Track</h2>
+                <p>For over four decades, Velocity Auto has curated the world's most impressive automotive collections. We don't just sell cars; we deliver adrenaline. Every vehicle that bears the Velocity badge carries the DNA of a champion, forged in the crucible of modern engineering.</p>
+                <a href="#engineering" class="btn btn-outline">Explore Our DNA</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="models" class="models-section">
+        <div class="container">
+            <div class="section-title fade-up">
+                <h2>Our Masterpieces</h2>
+                <p>Engineered for the track, refined for the street.</p>
+            </div>
+            <div class="car-grid">
+                <div class="car-card fade-up">
+                    <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=800&q=80" alt="Porsche 911 GT3">
+                    <div class="car-info">
+                        <h3>Porsche 911 GT3</h3>
+                        <div class="specs">
+                            <span><i class="spec-val">3.2s</i> 0-60</span>
+                            <span><i class="spec-val">502</i> HP</span>
+                        </div>
+                        <button class="btn btn-block btn-details" data-car="sports">View Details</button>
+                    </div>
+                </div>
+                <div class="car-card fade-up delay-1">
+                    <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=800&q=80" alt="Mercedes S-Class">
+                    <div class="car-info">
+                        <h3>Mercedes S-Class</h3>
+                        <div class="specs">
+                            <span><i class="spec-val">4.4s</i> 0-60</span>
+                            <span><i class="spec-val">496</i> HP</span>
+                        </div>
+                        <button class="btn btn-block btn-details" data-car="sedan">View Details</button>
+                    </div>
+                </div>
+                <div class="car-card fade-up delay-2">
+                    <img src="https://www.topgear.com/sites/default/files/2024/10/1-Lamborghini-Urus-SE-review-2024.jpg" alt="Lamborghini Urus">
+                    <div class="car-info">
+                        <h3>Lamborghini Urus</h3>
+                        <div class="specs">
+                            <span><i class="spec-val">3.1s</i> 0-60</span>
+                            <span><i class="spec-val">657</i> HP</span>
+                        </div>
+                        <button class="btn btn-block btn-details" data-car="suv">View Details</button>
+                    </div>
+                </div>
+                <div class="car-card fade-up delay-2">
+                    <img src="https://res.cloudinary.com/unix-center/image/upload/c_limit,dpr_3.0,f_auto,fl_progressive,g_center,h_580,q_75,w_906/tnt1sdreuccr9iqjyewf.jpg" alt="Lamborghini Huracan">
+                    <div class="car-info">
+                        <h3>Lamborghini Huracan</h3>
+                        <div class="specs">
+                            <span><i class="spec-val">3.2s</i> 0-60</span>
+                            <span><i class="spec-val">631</i> HP</span>
+                        </div>
+                        <button class="btn btn-block btn-details" data-car="luxury">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="engineering" class="engineering">
+        <div class="container eng-container">
+            <div class="eng-text fade-up">
+                <h2>Aerodynamics Redefined</h2>
+                <p>Every curve and vent on a Velocity vehicle serves a distinct purpose. By manipulating airflow to reduce drag and increase downforce, we achieve cornering speeds that defy physics.</p>
+                <div class="stats-row">
+                    <div class="stat">
+                        <span class="count" data-target="450">0</span>+
+                        <label>Lbs Downforce</label>
+                    </div>
+                    <div class="stat">
+                        <span class="count" data-target="50">0</span>%
+                        <label>Lighter Chassis</label>
+                    </div>
+                </div>
+            </div>
+            <div class="eng-image fade-up delay-1">
+                <img src="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=800&q=80" alt="Engine details">
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Tabs Section -->
+    <section id="technology" class="technology-section">
+        <div class="container">
+            <div class="section-title fade-up">
+                <h2>The Cockpit</h2>
+                <p>Where man and machine become one.</p>
+            </div>
+            <div class="tabs-container fade-up delay-1">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-target="tab-1">Telemetry</button>
+                    <button class="tab-btn" data-target="tab-2">Materials</button>
+                    <button class="tab-btn" data-target="tab-3">Audio</button>
+                </div>
+                <div class="tab-content">
+                    <div class="tab-pane active" id="tab-1">
+                        <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1200&q=80" alt="Dashboard">
+                        <div class="pane-info">
+                            <h3>Holographic HUD</h3>
+                            <p>Project vital telemetry directly onto the windshield. Never take your eyes off the road.</p>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="tab-2">
+                        <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1200&q=80" alt="Interior">
+                        <div class="pane-info">
+                            <h3>Alcantara & Carbon</h3>
+                            <p>Hand-stitched Alcantara leather meets aerospace-grade carbon fiber to reduce weight and maximize tactile feedback.</p>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="tab-3">
+                        <img src="https://images.unsplash.com/photo-1605809511116-24ba04735ca3?auto=format&fit=crop&w=1200&q=80" alt="Audio">
+                        <div class="pane-info">
+                            <h3>Sonic Perfection</h3>
+                            <p>A bespoke 24-speaker surround system engineered to overcome engine roar, delivering concert-hall acoustics.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews-section">
+        <div class="container">
+            <div class="section-title fade-up">
+                <h2>The Critics Agree</h2>
+                <p>Acclaimed by the world's most demanding automotive journalists.</p>
+            </div>
+            <div class="review-grid">
+                <div class="review-card fade-up">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">"A paradigm shift in automotive engineering. The Velocity Sports Coupe doesn't just push the envelope; it shreds it entirely."</p>
+                    <div class="author">- Auto Velocity Magazine</div>
+                </div>
+                <div class="review-card fade-up delay-1">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">"Terrifyingly fast, yet refined enough to drive to the opera. It is the uncompromising sedan we've been waiting for."</p>
+                    <div class="author">- The Grand Tourer</div>
+                </div>
+                <div class="review-card fade-up delay-2">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">"You don't drive a Velocity; you simply hold on as it warps the very fabric of space and time around you."</p>
+                    <div class="author">- Motor Pinnacle</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Test Drive Booking Section -->
+    <section id="contact" class="booking-section">
+        <div class="container booking-wrapper fade-up">
+            <div class="booking-text">
+                <h2>Reserve Your <br><span class="accent">Test Drive</span></h2>
+                <p>Experience the visceral power of a Velocity vehicle. Fill out the form to schedule a private track session with our professional drivers.</p>
+            </div>
+            <div class="booking-form-box">
+                <form id="test-drive-form">
+                    <div class="input-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">Full Name</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">Email Address</label>
+                    </div>
+                    <div class="input-group">
+                        <select id="model" required>
+                            <option value="" disabled selected>Select Model</option>
+                            <option value="sports">Porsche 911 GT3</option>
+                            <option value="sedan">Mercedes S-Class</option>
+                            <option value="suv">Lamborghini Urus</option>
+                            <option value="luxury">Bentley Continental GT</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span class="btn-text">Schedule Session</span>
+                        <div class="spinner"></div>
+                    </button>
+                    <p class="form-feedback"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content fade-up">
+            <div class="brand">VELOCITY.</div>
+            <p>&copy; 2026 Velocity Auto. Performance without limits.</p>
+        </div>
+    </footer>
+
+    <!-- Car Details Modal -->
+    <div class="modal-overlay" id="car-modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modal-img" src="" alt="Car">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modal-title">Car Name</h2>
+                    <p id="modal-desc">Description goes here.</p>
+                    
+                    <div class="detailed-specs">
+                        <div class="d-spec">
+                            <label>Top Speed</label>
+                            <strong id="modal-speed">0 mph</strong>
+                        </div>
+                        <div class="d-spec">
+                            <label>Power</label>
+                            <strong id="modal-power">0 HP</strong>
+                        </div>
+                        <div class="d-spec">
+                            <label>Engine</label>
+                            <strong id="modal-engine">V8</strong>
+                        </div>
+                        <div class="d-spec">
+                            <label>Starting Price</label>
+                            <strong id="modal-price">$0</strong>
+                        </div>
+                    </div>
+                    
+                    <!-- Color selector feature -->
+                    <div class="color-picker">
+                        <label>Select Finish:</label>
+                        <div class="colors">
+                            <div class="color-dot active" style="background: #e50914;" data-hue="0"></div>
+                            <div class="color-dot" style="background: #ffffff;" data-hue="100" data-saturate="0" data-brightness="2"></div>
+                            <div class="color-dot" style="background: #222222;" data-hue="0" data-saturate="0" data-brightness="0.3"></div>
+                            <div class="color-dot" style="background: #0078d7;" data-hue="210"></div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-primary modal-book-btn" onclick="document.querySelector('.modal-close').click(); document.getElementById('contact').scrollIntoView();">Book Test Drive</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="cars.js"></script>
+</body>
+</html>
